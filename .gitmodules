@@ -1,0 +1,15 @@
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/bishmie/campusdocs-cloud-service-user.git
+[submodule "student-service"]
+	path = student-service
+	url = https://github.com/bishmie/campusdocs-cloud-service-student.git
+[submodule "assignment-service"]
+	path = assignment-service
+	url = https://github.com/bishmie/campusdocs-cloud-service-assignment.git
+[submodule "submission-service"]
+	path = submission-service
+	url = https://github.com/bishmie/campusdocs-cloud-service-submission.git
+[submodule "file-service"]
+	path = file-service
+	url = https://github.com/bishmie/campusdocs-cloud-service-file.git
