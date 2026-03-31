@@ -1,6 +1,11 @@
 module.exports = {
     apps: [
         {
+            name:"cloud-sql-auth-proxy",
+            script: "./cloud-sql-proxy campusdocs:asia-southeast1:mysql-vm --private-ip",
+            log_file: "./logs/cloud-sql-auth-proxy.log",
+        },
+        {
             name: "user-service",
             script: "java -jar user-service/target/user-service-0.0.1-SNAPSHOT.jar",
             log_file: "./logs/user-service.log",
